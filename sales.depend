@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1771616987 source:d:\laborator sda\sales\main.c
+	<stdio.h>
+	<stdlib.h>
+	"sales.c"
+
+1771617694 d:\laborator sda\sales\sales.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"sales.h"
+
+1771617694 d:\laborator sda\sales\sales.h
+
